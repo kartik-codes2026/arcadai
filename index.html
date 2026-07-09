@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Platformer - Desktop Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui">
+            <div class="ui-element">Coins: <span id="score">0</span></div>
+            <div class="ui-element">World: <span>1-1</span></div>
+        </div>
+        
+        <div id="screen-overlay" class="hidden">
+            <h1 id="screen-title">Game Over</h1>
+            <button id="restart-btn">Play Again</button>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+        <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
